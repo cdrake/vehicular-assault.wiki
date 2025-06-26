@@ -87,6 +87,46 @@ graph TD
 - `WeaponComponent` – custom logic for firing, cooldowns (not built-in)  
 - `AIControllerComponent` – decision trees, basic pathfinding  
 
+
+**Class Hierarchy
+### Game Object Class Hierarchy
+
+```mermaid
+classDiagram
+  GameObject <|-- Vehicle
+  Vehicle <|-- PlayerCar
+  Vehicle <|-- EnemyCar
+  GameObject <|-- Projectile
+  GameObject <|-- Obstacle
+
+  class GameObject {
+    +string id
+    +Component[] components
+    +update()
+  }
+
+  class Vehicle {
+    +mountWeapon()
+    +moveTo(position)
+  }
+
+  class PlayerCar {
+    +handleInput()
+  }
+
+  class EnemyCar {
+    +AIControllerComponent
+  }
+
+  class Projectile {
+    +damage: number
+    +explode()
+  }
+
+  class Obstacle {
+    +isStatic: true
+  }
+```
 ---
 
 ## Art List
