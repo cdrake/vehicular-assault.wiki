@@ -21,7 +21,7 @@
 - **Vehicular combat** – shares elements with *Twisted Metal* and *Mad Max*.  
 - The game blends classic tabletop RPG customization (like *Car Wars*) with modern digital tactics.
 
-> _Image: Insert related_games_comparison.jpg here if using image-based markdown_
+![Car Wars](https://upload.wikimedia.org/wikipedia/en/f/f4/Carwars.jpg)
 
 ---
 
