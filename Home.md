@@ -4,7 +4,7 @@
 **Name of the Game**: Vehicular Assault  
 **Development Team**: CK Interactive  
 **Team Members**:  
-- Christopher Drake  
+- Chris Drake  
 - Kara Wacenske  
 
 ---
