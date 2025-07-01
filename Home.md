@@ -41,6 +41,41 @@
 - Main menu: Start Game, Options, Exit  
 - In-game HUD: Vehicle health, action points, weapon cooldowns  
 
+```mermaid
+flowchart TD
+  Start --> Plan
+  Plan --> Movement
+  Movement --> Move1
+  Move1 --> Check1
+  Check1 --> Move2
+  Move2 --> Check2
+  Check2 --> Move3
+  Move3 --> Check3
+  Check3 --> Firing
+  Firing --> Targeting
+  Targeting --> Roll
+  Roll --> Damage
+  Damage --> Status
+  Status --> End
+  End --> Start
+
+  Start[Start of Turn]
+  Plan[Plan Speed and Maneuvers]
+  Movement[Movement Phase]
+  Move1[Move Vehicles Phase 1]
+  Check1[Control Roll or Hazard Check]
+  Move2[Move Vehicles Phase 2]
+  Check2[Control Roll or Hazard Check]
+  Move3[Move Vehicles Phase 3]
+  Check3[Control Roll or Hazard Check]
+  Firing[Firing Phase]
+  Targeting[Choose Targets]
+  Roll[Roll To Hit]
+  Damage[Resolve Damage]
+  Status[Check Vehicle Status]
+  End[End of Turn]
+```
+
 > _Image: Insert ui_mockup.png here_
 
 ---
