@@ -1,1 +1,0 @@
-Technical Design Place holder
