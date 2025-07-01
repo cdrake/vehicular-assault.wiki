@@ -41,6 +41,7 @@
 - Main menu: Start Game, Options, Exit  
 - In-game HUD: Vehicle health, action points, weapon cooldowns  
 
+**Turn Sequence**
 ```mermaid
 flowchart TD
   Start --> Plan
