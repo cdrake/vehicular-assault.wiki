@@ -1,0 +1,159 @@
+## Game Design
+
+### Overview
+
+**Overall Game Concepts**  
+*Vehicular Assault* is a turn-based tactical combat game inspired by *Steve Jackson's Car Wars*. The player controls a customized vehicle outfitted with weapons, armor, and gadgets, and must outmaneuver and outgun enemies in various urban and desert arenas. The gameplay incorporates both *formal elements* (rules, actions, win conditions) and *dramatic elements* (challenge, narrative conflict, surprise) to provide a deeply strategic and replayable experience.
+
+**Game Genre and Related Games**  
+- **Turn-based strategy/tactics** – similar to *Into the Breach*, *Advance Wars*, and *Car Wars*.  
+- **Vehicular combat** – shares elements with *Twisted Metal* and *Mad Max*.  
+- The game blends classic tabletop RPG customization (like *Car Wars*) with modern digital tactics.
+
+![Car Wars](https://upload.wikimedia.org/wikipedia/en/f/f4/Carwars.jpg)
+
+---
+
+### Gameplay Features and Mechanics
+
+**Interactions and Rules**  
+- Players control one vehicle at a time.  
+- Movement and attacks are governed by a turn-based system.  
+- Line-of-sight and terrain affect targeting.  
+- Players can use special abilities based on components (turrets, mines, smokescreens).  
+
+**Objectives and Conflict**  
+- Win by destroying all enemy vehicles or capturing control points.  
+- Lose by having your vehicle destroyed.  
+
+**Menus and Interfaces**  
+- Main menu: Start Game, Options, Exit  
+- In-game HUD: Vehicle health, action points, weapon cooldowns  
+
+> _Image: Insert ui_mockup.png here_
+
+---
+
+## Technical Design
+
+**Game Engine, Platform, Other Software**  
+- Engine: Babylon.js + React  
+- Target Platform: Web (desktop, mobile optional)  
+- Modeling: Blender  
+- Asset Format: glTF (.glb)  
+
+**Scene State Diagram**
+
+```mermaid
+graph TD
+  MainMenu --> GameStart
+  GameStart --> CombatPhase
+  CombatPhase --> Victory
+  CombatPhase --> Defeat
+```
+
+**Game Object / Component Diagrams**
+```mermaid  
+graph TD
+  PlayerCar -->|has| PositionComponent
+  PlayerCar -->|has| HealthComponent
+  PlayerCar -->|has| WeaponComponent
+  EnemyCar -->|has| PositionComponent
+  EnemyCar -->|has| HealthComponent
+  EnemyCar -->|has| WeaponComponent
+  EnemyCar -->|has| AIControllerComponent
+  Projectile -->|has| DamageComponent
+  Obstacle -->|has| CollisionComponent
+```
+**Game Object List**  
+- `PlayerCar` – controllable vehicle prefab, includes weapon slots, armor, mobility  
+- `EnemyCar` – AI-controlled vehicle, different archetypes (light scout, heavy tank)  
+- `Projectile` – spawned on attack, handles collision and damage  
+- `Obstacle` – static object, affects movement and visibility  
+
+**Component List and Flowcharts**  
+- `PositionComponent` – base transform, managed by Babylon.js  
+- `WeaponComponent` – custom logic for firing, cooldowns (not built-in)  
+- `AIControllerComponent` – decision trees, basic pathfinding  
+
+
+**Class Hierarchy
+### Game Object Class Hierarchy
+
+```mermaid
+classDiagram
+  GameObject <|-- Vehicle
+  Vehicle <|-- PlayerCar
+  Vehicle <|-- EnemyCar
+  GameObject <|-- Projectile
+  GameObject <|-- Obstacle
+
+  class GameObject {
+    +string id
+    +Component[] components
+    +update()
+  }
+
+  class Vehicle {
+    +mountWeapon()
+    +moveTo(position)
+  }
+
+  class PlayerCar {
+    +handleInput()
+  }
+
+  class EnemyCar {
+    +AIControllerComponent
+  }
+
+  class Projectile {
+    +damage: number
+    +explode()
+  }
+
+  class Obstacle {
+    +isStatic: true
+  }
+```
+---
+
+## Art List
+
+**Visual Assets**  
+- Player Vehicle (3D model, .glb) – modular parts (turret, armor, wheels)  
+- Enemy Vehicles (light, medium, heavy)  
+- Arena Maps – tile-based scenes (urban and desert)  
+- UI Icons – weapon, shield, action points  
+
+**Animated Sequences**  
+1. Turret rotation and firing  
+2. Vehicle destruction (explosion + smoke)  
+3. Acceleration animation (dust, engine flare)  
+
+**Audio Assets**  
+- Weapon fire (OGG)  
+- Explosion (OGG)  
+- Engine rev (OGG)  
+- Power-up activate (OGG)  
+- Menu click (OGG)  
+- Background Music: Synthwave Combat Loop (MP3)
+
+---
+
+## Schedule
+
+| Week | Tasks |
+|------|-------|
+| 1    | Game design draft, concept sketches, GitHub repo setup |
+| 2    | Create player car prefab, basic movement & controls |
+| 3    | Enemy AI, turn system, firing logic |
+| 4    | Design UI, build HUD and main menu |
+| 5    | Model additional car parts, add sound effects |
+| 6    | Implement win/loss conditions, scene transitions |
+| 7    | Playtest and adjust difficulty, polish visuals |
+| 8    | Write final documentation, capture gameplay images |
+
+---
+
+*All visual aids and screenshots will be stored in `/images/` of the GitHub repo and referenced accordingly.*
