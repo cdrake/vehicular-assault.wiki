@@ -190,16 +190,15 @@ classDiagram
 
 ## Schedule
 
-| Week | Tasks |
-|------|-------|
-| 1    | Game design draft, concept sketches, GitHub repo setup |
-| 2    | Create player car prefab, basic movement & controls |
-| 3    | Enemy AI, turn system, firing logic |
-| 4    | Design UI, build HUD and main menu |
-| 5    | Model additional car parts, add sound effects |
-| 6    | Implement win/loss conditions, scene transitions |
-| 7    | Playtest and adjust difficulty, polish visuals |
-| 8    | Write final documentation, capture gameplay images |
+Week | Task Type | Description
+-- | -- | --
+1 | Planning | Define game concept, scope, and core mechanics.
+2 | Research | Review Babylon.js setup, physics engines, and Blender workflow.
+3 | Modeling | Create car model, wheels, and basic environment assets.
+4 | Programming | Implement car movement, camera controls, and collisions.
+5 | Programming | Add UI elements, scoring, and polish interactions.
+6 | Testing & Deployment | Playtest, fix bugs, and prepare final submission.
+
 
 ---
 
