@@ -1,15 +1,15 @@
-## Possible Storylines
+# Possible Storylines
 
 **Title of the Story**: "Turbo Tech Takedown"
-# Background: You’re a brilliant young inventor and street racing champion. You’ve recently joined a tech company to help develop futuristic smart cars. But oh no — your super-cool AI prototype, Spark, has been stolen by the company’s rogue division who wants to use it for shady business!
-# Current Situation: Spark is being transported through the city by a high-tech convoy. With your trusty muscle car, you launch into a high-speed chase through the neon-lit streets. You’ll need to use gadgets, clever driving, and your mechanical skills to outsmart the convoy and rescue Spark before it’s reprogrammed.
-# Gameplay Goals:
+### Background: You’re a brilliant young inventor and street racing champion. You’ve recently joined a tech company to help develop futuristic smart cars. But oh no — your super-cool AI prototype, Spark, has been stolen by the company’s rogue division who wants to use it for shady business!
+### Current Situation: Spark is being transported through the city by a high-tech convoy. With your trusty muscle car, you launch into a high-speed chase through the neon-lit streets. You’ll need to use gadgets, clever driving, and your mechanical skills to outsmart the convoy and rescue Spark before it’s reprogrammed.
+### Gameplay Goals:
 - Outsmart convoy vehicles with non-violent tech (like EMP pulses, oil slicks, and detour hacks)
 - Retrieve Spark the prototype car
 - Leak the shady team's plans to the city news app, making you a local hero
-# Tone: Fun, energetic, clever — like Spy Kids meets Mario Kart
+### Tone: Fun, energetic, clever — like Spy Kids meets Mario Kart
 
-# Notes to add? :
+**Notes to add?**:
 
 **Title of the Story**: "Street Justice"
 **Background**: You were once the best driver in the city. After taking a break from racing, you're back — but this time, you're on a mission to clean up your old neighborhood. The leader of the mischievous Dino Crew is back, and they’re causing chaos with prank raids and street mischief.
