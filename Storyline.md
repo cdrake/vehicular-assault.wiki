@@ -13,16 +13,18 @@ Spark is being transported through the city by a high-tech convoy. With your tru
 
 **Notes to add?**:
 
-**Title of the Story**: "Street Justice"
-**Background**: You were once the best driver in the city. After taking a break from racing, you're back — but this time, you're on a mission to clean up your old neighborhood. The leader of the mischievous Dino Crew is back, and they’re causing chaos with prank raids and street mischief.
-**Current Situation**: Your old car, now decked out with silly tricks like confetti bombs, sticky tires, and a honk cannon, is ready for one last ride. You must drive fast and outsmart the Dino Crew's convoy to chase down their prank van and stop their plans before they turn the city into a big mess.
-**Gameplay Goals**:
+## **Title of the Story**: "Street Justice"
+### Background:
+You were once the best driver in the city. After taking a break from racing, you're back — but this time, you're on a mission to clean up your old neighborhood. The leader of the mischievous Dino Crew is back, and they’re causing chaos with prank raids and street mischief.
+### Current Situation: 
+Your old car, now decked out with silly tricks like confetti bombs, sticky tires, and a honk cannon, is ready for one last ride. You must drive fast and outsmart the Dino Crew's convoy to chase down their prank van and stop their plans before they turn the city into a big mess.
+### Gameplay Goals:
 - Use trick items (foam spray, banana slicks, sound blasters) to stall and disarm Dino’s gang
 - Avoid obstacles and help clean up the city
 - Reach Dino and convince him to team up for good
-**Tone**: Colorful, cartoony, lighthearted
+### Tone: Colorful, cartoony, lighthearted
 
-#Notes to add? :
+# Notes to add? :
 
 
 **Title of the Story**: "Delivery Dash"
