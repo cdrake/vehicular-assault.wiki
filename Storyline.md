@@ -24,16 +24,19 @@ Your old car, now decked out with silly tricks like confetti bombs, sticky tires
 - Reach Dino and convince him to team up for good
 ### Tone: Colorful, cartoony, lighthearted
 
-# Notes to add? :
+**Notes to add?**:
 
 
-**Title of the Story**: "Delivery Dash"
-**Background**: You’re a super-fast delivery driver in a big futuristic city. Your sister isn’t feeling well, and the only cure is a special medical package being sent across the city by a slow-moving convoy.
-**Current Situation**: You’ve customized your delivery truck with fun mods like speed boosters, bumpers, and cloud-makers. Your goal is to race through traffic, help stuck drivers, and navigate tricky streets to intercept the medical crate — all while dodging quirky corporate bots who want to delay your mission!
-**Gameplay Goals**:
+## **Title of the Story**: "Delivery Dash"
+### Background:
+You’re a super-fast delivery driver in a big futuristic city. Your sister isn’t feeling well, and the only cure is a special medical package being sent across the city by a slow-moving convoy.
+### Current Situation**:
+You’ve customized your delivery truck with fun mods like speed boosters, bumpers, and cloud-makers. Your goal is to race through traffic, help stuck drivers, and navigate tricky streets to intercept the medical crate — all while dodging quirky corporate bots who want to delay your mission!
+### Gameplay Goals:
 - Solve traffic puzzles and navigate detours
 - Use fun tools to clear blocked roads and reach the convoy
 - Deliver the cure to the community clinic just in time
 **Tone**: Uplifting, action-packed, community-focused
-#Notes to add? :
+
+**Notes to add?**:
 
