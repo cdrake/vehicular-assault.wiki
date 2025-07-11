@@ -61,7 +61,10 @@ Our goal is to capture the strategic depth of tactical games while delivering th
   - `Crosshair / Aim Reticle` – centered on screen for turret aiming, rotates with mouse movement.  
   - `Minimap` – optional small map in bottom right corner showing arena layout and positions of enemies, allies, and obstacles.  
   - `Score / Objective Tracker` – top left listing current objective status and score tally.  
-  - `Speedometer` – dial or numeric display under tactical gear for current vehicle speed.  
+  - `Speedometer` – dial or numeric display under tactical gear for current vehicle speed.
+  - `Steering Wheel` - Shows turning and doubles as mobile control for turns
+  - `Fire Button` - Shows weapon ready and doubles as mobile control for firing primary weapon
+  - `Oil | Smoke | Caltrops` - Shows tactical gear readiness and doubles as mobile control deploying tactical gear  
 
 - `Controls` – typical input mapping for PC (keyboard + mouse):  
   - `W / Up Arrow` – accelerate  
