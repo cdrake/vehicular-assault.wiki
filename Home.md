@@ -22,9 +22,12 @@ Our goal is to capture the strategic depth of tactical games while delivering th
 
 #### Game Genre and Related Games
 
+<img width="1024" height="1080" alt="IMG_2242" src="https://github.com/user-attachments/assets/0e641f6e-de99-440a-a8ca-6f2f8c57ab1b" />
+
 - **Inspiration from turn-based tactics** – Car Wars, Into the Breach, Advance Wars.
 - **Real-time vehicular combat** – Twisted Metal, Mad Max.
 - **Customization and RPG elements** – design your own car loadouts, balancing speed, weapons, and durability.
+- **Storyline inspiration** - Mario Cart, Spy Kids, Grand Turismo
 
 ---
 
@@ -48,6 +51,7 @@ Our goal is to capture the strategic depth of tactical games while delivering th
 - Win by destroying all enemy vehicles or completing map objectives.
 - Lose by having your vehicle destroyed.
 - Optional respawn modes for multiplayer or single-player wave challenges.
+- For example, there is a storyline for each different character chosen. Each of the characters will have to get into a vehicular assault but for different reasons. One of them is saving their prototype from the rogue divisions and is in a high speed chase with a convoy to secure the prototype to save the city.
 
 #### Menus and Interfaces
 - Main menu: Start Game, Options, Exit
