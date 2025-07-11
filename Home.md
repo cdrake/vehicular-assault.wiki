@@ -75,7 +75,8 @@ Our goal is to capture the strategic depth of tactical games while delivering th
   - `Mouse / Right Stick` – adjust camera (if free-camera mode is implemented)  
 
 
-> _Image: Insert ui_mockup.png here_
+## HUD Concept Art
+<img width="1024" height="1080" alt="IMG_2242" src="https://github.com/user-attachments/assets/0e641f6e-de99-440a-a8ca-6f2f8c57ab1b" />
 
 ---
 
@@ -240,6 +241,7 @@ classDiagram
 - Tactical Gear - Oil dispensers, smoke screen generators, etc  
 - Arena Maps – tile-based scenes (urban and desert)  
 - UI Icons – weapon, tactical gear, action points  
+
 
 **Animated Sequences**  
 1. Turret rotation and firing  
