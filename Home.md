@@ -20,6 +20,8 @@ While Car Wars and many classic tactical games (Into the Breach, Advance Wars) a
 
 Our goal is to capture the strategic depth of tactical games while delivering the immediacy and intensity of real-time driving combat.
 
+As a player your goal is to choose a storyline you want to play and complete the objectives that are given from that storyline. For example in the storyline "Turbo Tech Takedown" your main goal is to track down the prototype stolen and leave your vehicle unscathed.
+
 #### Game Genre and Related Games
 
 <img width="1024" height="1080" alt="IMG_2242" src="https://github.com/user-attachments/assets/0e641f6e-de99-440a-a8ca-6f2f8c57ab1b" />
