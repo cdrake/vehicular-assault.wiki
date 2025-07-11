@@ -55,13 +55,13 @@ Our goal is to capture the strategic depth of tactical games while delivering th
 ---
 **Controls and HUD**  
 - `HUD Elements` – overlay on-screen during gameplay to show critical info:  
-  - `Health Bar` – horizontal bar at top-left or bottom-left, indicates vehicle durability.  
-  - `Weapon Status` – icons or text in lower center or corner, showing equipped primary and secondary weapons with cooldown timers.  
-  - `Equipment Readiness` – indicator for tactical gear (oil slicks, caltrops, smokescreen), with availability or cooldown display.  
+  - `Health Bar` – horizontal bar at top-right indicates vehicle durability.  
+  - `Weapon Status` – icons or text in top right showing equipped primary and secondary weapons with cooldown timers.  
+  - `Equipment Readiness` – indicator in top right for tactical gear (oil slicks, caltrops, smokescreen), with availability or cooldown display.  
   - `Crosshair / Aim Reticle` – centered on screen for turret aiming, rotates with mouse movement.  
-  - `Minimap` – optional small map in corner showing arena layout and positions of enemies, allies, and obstacles.  
-  - `Score / Objective Tracker` – top or side panel listing current objective status and score tally.  
-  - `Speedometer` – optional dial or numeric display for current vehicle speed.  
+  - `Minimap` – optional small map in bottom right corner showing arena layout and positions of enemies, allies, and obstacles.  
+  - `Score / Objective Tracker` – top left listing current objective status and score tally.  
+  - `Speedometer` – dial or numeric display under tactical gear for current vehicle speed.  
 
 - `Controls` – typical input mapping for PC (keyboard + mouse):  
   - `W / Up Arrow` – accelerate  
