@@ -6,6 +6,7 @@
 **Team Members**:  
 - Chris Drake  
 - Kara Wacenske  
+- Ayush Parambath
 
 ---
 
