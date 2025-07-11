@@ -13,70 +13,67 @@
 ## Game Design
 
 ### Overview
+#### Overall Game Concepts
+Vehicular Assault is a real-time, physics-based vehicular combat game inspired by the tactical design of Steve Jackson's Car Wars.
 
-**Overall Game Concepts**  
-*Vehicular Assault* is a turn-based tactical combat game inspired by *Steve Jackson's Car Wars*. The player controls a customized vehicle outfitted with weapons, armor, and gadgets, and must outmaneuver and outgun enemies in various urban and desert arenas. The gameplay incorporates both *formal elements* (rules, actions, win conditions) and *dramatic elements* (challenge, narrative conflict, surprise) to provide a deeply strategic and replayable experience.
+While Car Wars and many classic tactical games (Into the Breach, Advance Wars) are turn-based, Vehicular Assault reimagines these ideas as a fast-paced simultaneous-action experience. Players still customize vehicles with weapons, armor, and gadgets, but combat plays out live, with all players and enemies acting at the same time.
 
-**Game Genre and Related Games**  
-- **Turn-based strategy/tactics** – similar to *Into the Breach*, *Advance Wars*, and *Car Wars*.  
-- **Vehicular combat** – shares elements with *Twisted Metal* and *Mad Max*.  
-- The game blends classic tabletop RPG customization (like *Car Wars*) with modern digital tactics.
+Our goal is to capture the strategic depth of tactical games while delivering the immediacy and intensity of real-time driving combat.
 
-![Car Wars](https://upload.wikimedia.org/wikipedia/en/f/f4/Carwars.jpg)
+#### Game Genre and Related Games
+
+- **Inspiration from turn-based tactics** – Car Wars, Into the Breach, Advance Wars.
+- **Real-time vehicular combat** – Twisted Metal, Mad Max.
+- **Customization and RPG elements** – design your own car loadouts, balancing speed, weapons, and durability.
 
 ---
 
 ### Gameplay Features and Mechanics
+#### Interactions and Rules
 
-**Interactions and Rules**  
-- Players control one vehicle at a time.  
-- Movement and attacks are governed by a turn-based system.  
-- Line-of-sight and terrain affect targeting.  
-- Players can use special abilities based on components (turrets, mines, smokescreens).  
+- Players control one vehicle in real time using keyboard/gamepad.
 
-**Objectives and Conflict**  
-- Win by destroying all enemy vehicles or capturing control points.  
-- Lose by having your vehicle destroyed.  
+- Movement, steering, ramming, and firing all happen simultaneously.
 
-**Menus and Interfaces**  
-- Main menu: Start Game, Options, Exit  
-- In-game HUD: Vehicle health, action points, weapon cooldowns  
+- Physics-based collisions determine damage when ramming.
 
-**Turn Sequence**
-```mermaid
-flowchart TD
-  Start --> Plan
-  Plan --> Movement
-  Movement --> Move1
-  Move1 --> Check1
-  Check1 --> Move2
-  Move2 --> Check2
-  Check2 --> Move3
-  Move3 --> Check3
-  Check3 --> Firing
-  Firing --> Targeting
-  Targeting --> Roll
-  Roll --> Damage
-  Damage --> Status
-  Status --> End
-  End --> Start
+- Players equip their vehicles with tactical gear such as oil slick dispensers, caltrop droppers, or smokescreen generators to hamper pursuers.
 
-  Start[Start of Turn]
-  Plan[Plan Speed and Maneuvers]
-  Movement[Movement Phase]
-  Move1[Move Vehicles Phase 1]
-  Check1[Control Roll or Hazard Check]
-  Move2[Move Vehicles Phase 2]
-  Check2[Control Roll or Hazard Check]
-  Move3[Move Vehicles Phase 3]
-  Check3[Control Roll or Hazard Check]
-  Firing[Firing Phase]
-  Targeting[Choose Targets]
-  Roll[Roll To Hit]
-  Damage[Resolve Damage]
-  Status[Check Vehicle Status]
-  End[End of Turn]
-```
+- Environmental obstacles and terrain add tactical positioning challenges.
+
+- Opponents use AI to drive and fight simultaneously.
+
+#### Objectives and Conflict
+
+- Win by destroying all enemy vehicles or completing map objectives.
+- Lose by having your vehicle destroyed.
+- Optional respawn modes for multiplayer or single-player wave challenges.
+
+#### Menus and Interfaces
+- Main menu: Start Game, Options, Exit
+- In-game HUD: Vehicle health, weapon status, score
+---
+**Controls and HUD**  
+- `HUD Elements` – overlay on-screen during gameplay to show critical info:  
+  - `Health Bar` – horizontal bar at top-left or bottom-left, indicates vehicle durability.  
+  - `Weapon Status` – icons or text in lower center or corner, showing equipped primary and secondary weapons with cooldown timers.  
+  - `Equipment Readiness` – indicator for tactical gear (oil slicks, caltrops, smokescreen), with availability or cooldown display.  
+  - `Crosshair / Aim Reticle` – centered on screen for turret aiming, rotates with mouse movement.  
+  - `Minimap` – optional small map in corner showing arena layout and positions of enemies, allies, and obstacles.  
+  - `Score / Objective Tracker` – top or side panel listing current objective status and score tally.  
+  - `Speedometer` – optional dial or numeric display for current vehicle speed.  
+
+- `Controls` – typical input mapping for PC (keyboard + mouse):  
+  - `W / Up Arrow` – accelerate  
+  - `S / Down Arrow` – brake / reverse  
+  - `A / Left Arrow` – turn left  
+  - `D / Right Arrow` – turn right  
+  - `Mouse Movement` – aim and rotate weapon turrets  
+  - `Left Mouse Button` – primary weapon fire  
+  - `Right Mouse Button` – secondary weapon fire (if equipped)  
+  - `Spacebar` – deploy tactical gear (oil slicks, caltrops, smokescreen)  
+  - `Mouse / Right Stick` – adjust camera (if free-camera mode is implemented)  
+
 
 > _Image: Insert ui_mockup.png here_
 
@@ -93,39 +90,89 @@ flowchart TD
 **Scene State Diagram**
 
 ```mermaid
-graph TD
-  MainMenu --> GameStart
-  GameStart --> CombatPhase
-  CombatPhase --> Victory
-  CombatPhase --> Defeat
+stateDiagram-v2
+  [*] --> MainMenu
+  MainMenu --> ScenarioSelect
+  ScenarioSelect --> LoadScene
+  LoadScene --> CombatPhase
+  CombatPhase --> EvaluateObjectives
+  EvaluateObjectives --> Victory: Objectives Completed
+  EvaluateObjectives --> Defeat: Objectives Failed
+  Victory --> ResultsScreen
+  Defeat --> ResultsScreen
+  ResultsScreen --> MainMenu
 ```
+**Real Time Game Loop**
+```mermaid
+sequenceDiagram
+  participant Player
+  participant InputSystem
+  participant WeaponSystem
+  participant EquipmentSystem
+  participant PhysicsEngine
+  participant Renderer
 
+  loop Every Frame
+    Player->>InputSystem: Provide driving & aiming controls
+    InputSystem->>PhysicsEngine: Apply forces (acceleration, steering)
+    InputSystem->>WeaponSystem: Check fire input
+    WeaponSystem->>PhysicsEngine: Spawn projectiles
+    InputSystem->>EquipmentSystem: Check deploy input
+    EquipmentSystem->>PhysicsEngine: Spawn traps (oil slicks, caltrops)
+    PhysicsEngine->>Player: Update position, collisions
+    PhysicsEngine->>Renderer: Scene state
+    Renderer->>Player: Draw frame
+  end
+```
 **Game Object / Component Diagrams**
 ```mermaid  
 graph TD
   PlayerCar -->|has| PositionComponent
   PlayerCar -->|has| HealthComponent
   PlayerCar -->|has| WeaponComponent
+  PlayerCar -->|has| EquipmentComponent
+
   EnemyCar -->|has| PositionComponent
   EnemyCar -->|has| HealthComponent
   EnemyCar -->|has| WeaponComponent
+  EnemyCar -->|has| EquipmentComponent
   EnemyCar -->|has| AIControllerComponent
+
   Projectile -->|has| DamageComponent
+
   Obstacle -->|has| CollisionComponent
+
+  Weapon -->|has| FireComponent
+  Weapon -->|has| CooldownComponent
+  Weapon -->|has| DamageComponent
+
+  TacticalGear -->|has| DeployComponent
+  TacticalGear -->|has| EffectComponent
+  TacticalGear -->|has| DurationComponent
 ```
 **Game Object List**  
-- `PlayerCar` – controllable vehicle prefab, includes weapon slots, armor, mobility  
-- `EnemyCar` – AI-controlled vehicle, different archetypes (light scout, heavy tank)  
+- `Player Car` – controllable vehicle prefab, includes weapon slots, armor, mobility  
+- `Enemy Car` – AI-controlled vehicle, different archetypes (light scout, heavy tank)
+- `Weapon` - Mounted item for firing projectiles (machine guns, rockets).
+- `Tactical Gear`- Mounted item for deploying traps (oil slick dispensers, caltrop droppers, smokescreens).  
 - `Projectile` – spawned on attack, handles collision and damage  
 - `Obstacle` – static object, affects movement and visibility  
 
 **Component List and Flowcharts**  
 - `PositionComponent` – base transform, managed by Babylon.js  
-- `WeaponComponent` – custom logic for firing, cooldowns (not built-in)  
-- `AIControllerComponent` – decision trees, basic pathfinding  
+- `HealthComponent` – tracks vehicle durability  
+- `WeaponComponent` – manages mounted weapons and firing logic  
+- `EquipmentComponent` – manages mounted tactical gear and deployment logic  
+- `AIControllerComponent` – controls enemy vehicle behavior and pathfinding  
+- `FireComponent` – handles weapon firing input and projectile spawning  
+- `CooldownComponent` – tracks weapon cooldown timers  
+- `DamageComponent` – defines damage values for projectiles or collisions  
+- `DeployComponent` – handles tactical gear deployment actions  
+- `EffectComponent` – describes the effect type of tactical gear (oil slick, caltrops, smokescreen)  
+- `DurationComponent` – tracks how long deployed tactical gear remains active in the scene  
+- `CollisionComponent` – defines obstacle or hazard collision detection  
 
 
-**Class Hierarchy
 ### Game Object Class Hierarchy
 
 ```mermaid
@@ -135,6 +182,8 @@ classDiagram
   Vehicle <|-- EnemyCar
   GameObject <|-- Projectile
   GameObject <|-- Obstacle
+  GameObject <|-- Weapon
+  GameObject <|-- TacticalGear
 
   class GameObject {
     +string id
@@ -144,6 +193,7 @@ classDiagram
 
   class Vehicle {
     +mountWeapon()
+    +mountGear()
     +moveTo(position)
   }
 
@@ -162,6 +212,18 @@ classDiagram
 
   class Obstacle {
     +isStatic: true
+  }
+
+  class Weapon {
+    +fire()
+    +cooldown: number
+    +damage: number
+  }
+
+  class TacticalGear {
+    +deploy()
+    +effectType: string
+    +duration: number
   }
 ```
 ---
@@ -183,7 +245,7 @@ classDiagram
 - Weapon fire (OGG)  
 - Explosion (OGG)  
 - Engine rev (OGG)  
-- Power-up activate (OGG)  
+- Tactical gear activate (OGG)  
 - Menu click (OGG)  
 - Background Music: Synthwave Combat Loop (MP3)
 
@@ -204,3 +266,27 @@ Week | Task Type | Description
 ---
 
 *All visual aids and screenshots will be stored in `/images/` of the GitHub repo and referenced accordingly.*
+
+## Development Log
+
+| Week | Task Type     | Description |
+| ---- | -------------- | ----------- |
+| 1    | Setup          | Created project scaffold with Vite and React/TypeScript template. Installed Babylon.js with React plugin. Created initial repository. |
+| 1    | Documentation  | Created Wiki and issue backlog. Set up deploy workflow for GitHub Pages. Updated `index.html` title. |
+| 1    | Research       | Watched Blender car modeling tutorial (first 18 minutes). |
+| 1    | Modeling       | Started creating first car model in Blender. |
+| 1    | Audio          | Researched copyright-free music in YouTube Studio Audio Library. |
+| 1    | Programming    | Added map loading (materials, lighting, primitives). Implemented routing with state management. Added universal camera with control switching and above-ground constraints. |
+| 1    | Programming    | Created VFX page with particle effects and sound. Downloaded spark sound from freesound.org. |
+| 1    | Documentation  | Created storyline Wiki page. Updated game loop flowchart in Wiki. |
+| 1    | Modeling       | Started storyline 1 design. |
+| 1    | Programming    | Added WASD controls for car. Constrained arc rotate camera above ground. |
+| 2    | Modeling       | Worked on steerable car model. Experimented with physics engine. Finished storyline 1. |
+| 2    | Modeling       | Started storyline 2. Created new car model with separate wheels and chassis. |
+| 2    | Modeling       | Created and finished storyline 3. |
+| 2    | Modeling       | Worked on steerable pivots for wheels. |
+| 3    | Setup          | Installed Havoc physics engine. |
+| 3    | Programming    | Used Babylon.js example code to make steerable car. Updated car model geometry for individual wheels. Merged into main. |
+| 3    | Documentation  | Created Contributing Wiki page. |
+| 3    | Programming    | Added mobile controls. Added JSON map loading. Reviewed Babylon.js collision techniques in forums. |
+
