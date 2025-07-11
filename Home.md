@@ -124,8 +124,8 @@ sequenceDiagram
     Renderer->>Player: Draw frame
   end
 ```
-**Game Object / Component Diagrams**
-```mermaid  
+**Game Object / Component Diagrams**  
+```mermaid
 graph TD
   PlayerCar -->|has| PositionComponent
   PlayerCar -->|has| HealthComponent
@@ -143,12 +143,14 @@ graph TD
   Obstacle -->|has| CollisionComponent
 
   Weapon -->|has| FireComponent
+  Weapon -->|has| RateOfFireComponent
   Weapon -->|has| CooldownComponent
   Weapon -->|has| DamageComponent
 
   TacticalGear -->|has| DeployComponent
   TacticalGear -->|has| EffectComponent
   TacticalGear -->|has| DurationComponent
+  TacticalGear -->|has| CooldownComponent
 ```
 **Game Object List**  
 - `Player Car` – controllable vehicle prefab, includes weapon slots, armor, mobility  
@@ -173,8 +175,7 @@ graph TD
 - `CollisionComponent` – defines obstacle or hazard collision detection  
 
 
-### Game Object Class Hierarchy
-
+**Game Object Class Hierarchy**  
 ```mermaid
 classDiagram
   GameObject <|-- Vehicle
@@ -216,6 +217,7 @@ classDiagram
 
   class Weapon {
     +fire()
+    +rateOfFire: number
     +cooldown: number
     +damage: number
   }
@@ -223,6 +225,7 @@ classDiagram
   class TacticalGear {
     +deploy()
     +effectType: string
+    +cooldown: number
     +duration: number
   }
 ```
@@ -232,21 +235,28 @@ classDiagram
 
 **Visual Assets**  
 - Player Vehicle (3D model, .glb) – modular parts (turret, armor, wheels)  
-- Enemy Vehicles (light, medium, heavy)  
+- Enemy Vehicles (light, medium, heavy)
+- Weapons - turrets, machine guns, rockets, flame throwers
+- Tactical Gear - Oil dispensers, smoke screen generators, etc  
 - Arena Maps – tile-based scenes (urban and desert)  
-- UI Icons – weapon, shield, action points  
+- UI Icons – weapon, tactical gear, action points  
 
 **Animated Sequences**  
 1. Turret rotation and firing  
-2. Vehicle destruction (explosion + smoke)  
+2. Vehicle destruction / damage (explosion + smoke)  
 3. Acceleration animation (dust, engine flare)  
 
 **Audio Assets**  
-- Weapon fire (OGG)  
-- Explosion (OGG)  
-- Engine rev (OGG)  
-- Tactical gear activate (OGG)  
-- Menu click (OGG)  
+- Weapon fire (OGG/WAV)  
+- Explosion (OGG/WAV)
+- Engine cruise (OGG/WAV)  
+- Engine rev (OGG/WAV)
+- Tire squeal (OGG/WAV)
+- Machine gun fire (OGG/WAV)
+- Flame thrower (OGG/WAV)
+- Rocket (OGG/WAV)  
+- Tactical gear activate (OGG/WAV)  
+- Menu click (OGG/WAV)  
 - Background Music: Synthwave Combat Loop (MP3)
 
 ---
