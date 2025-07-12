@@ -23,12 +23,18 @@ Our goal is to capture the strategic depth of tactical games while delivering th
 As a player your goal is to choose a storyline you want to play and complete the objectives that are given from that storyline. For example in the storyline "Turbo Tech Takedown" your main goal is to track down the prototype stolen and leave your vehicle unscathed.
 
 #### Game Genre and Related Games
-
-<img width="1024" height="1080" alt="IMG_2242" src="https://github.com/user-attachments/assets/0e641f6e-de99-440a-a8ca-6f2f8c57ab1b" />
+![car_wars](https://github.com/user-attachments/assets/638f7acf-adcb-41fe-bd36-6c814538184a)
 
 - **Inspiration from turn-based tactics** – Car Wars, Into the Breach, Advance Wars.
+
+![mad_max](https://github.com/user-attachments/assets/6c7f453c-acf2-4f7b-b1f5-3cc725e6ca46)
+
 - **Real-time vehicular combat** – Twisted Metal, Mad Max.
 - **Customization and RPG elements** – design your own car loadouts, balancing speed, weapons, and durability.
+
+![mariokart](https://github.com/user-attachments/assets/14960b13-3468-44c6-9864-b71068a825a0)
+![gran_turismo](https://github.com/user-attachments/assets/cdaf65c8-84d3-4ef0-8bfd-e3976961e108)
+
 - **Storyline inspiration** - Mario Cart, Spy Kids, Grand Turismo
 
 ---
@@ -59,7 +65,10 @@ As a player your goal is to choose a storyline you want to play and complete the
 - Main menu: Start Game, Options, Exit
 - In-game HUD: Vehicle health, weapon status, score
 ---
-**Controls and HUD**  
+**Controls and HUD**
+
+![screen_prototype](https://github.com/user-attachments/assets/ab9bf393-1ec8-4090-a16a-9bb9888e12fe)
+
 - `HUD Elements` – overlay on-screen during gameplay to show critical info:  
   - `Health Bar` – horizontal bar at top-right indicates vehicle durability.  
   - `Weapon Status` – icons or text in top right showing equipped primary and secondary weapons with cooldown timers.  
