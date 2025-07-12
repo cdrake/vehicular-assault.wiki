@@ -252,19 +252,28 @@ classDiagram
 
 ## Art List
 
-**Visual Assets**  
-- Player Vehicle (3D model, .glb) – modular parts (turret, armor, wheels)  
-- Enemy Vehicles (light, medium, heavy)
-- Weapons - turrets, machine guns, rockets, flame throwers
-- Tactical Gear - Oil dispensers, smoke screen generators, etc  
-- Arena Maps – tile-based scenes (urban and desert)  
-- UI Icons – weapon, tactical gear, action points  
+**Compound / Composite Visual Assets**  
+- `Arena Maps` – assembled from modular tile prefabs (urban grid, desert highway, arena layout)  
+- `Player Vehicle` – modular parts combined into a controllable vehicle (turret, armor, wheels)  
+- `Enemy Vehicles` – variations combining shared components (light, medium, heavy)  
+
+**Prefab Visual Assets**  
+- `Weapon` – individual mounted assets (turret, machine gun, rocket launcher, flame thrower)  
+- `Tactical Gear` – deployable devices (oil dispensers, smokescreen generators, caltrop droppers)  
+- `Projectile` – bullet, rocket, flame particle prefabs  
+- `Obstacle` – static environmental objects (barriers, walls, debris)  
 
 
 **Animated Sequences**  
-1. Turret rotation and firing  
-2. Vehicle destruction / damage (explosion + smoke)  
-3. Acceleration animation (dust, engine flare)  
+1. Splash / Scene Loading Screen with jumping, shooting car (Prefab) 
+2. Enemy destruction replay (Dynamic) 
+3. Completing a race (Prefab)
+
+**Animated Actions/Articulations**
+1. Wheels turning
+2. Turret movement
+3. Weapon Fire
+4. Tactical Gear Deployment
 
 **Audio Assets**  
 - Weapon fire (OGG/WAV)  
