@@ -23,17 +23,17 @@ Our goal is to capture the strategic depth of tactical games while delivering th
 As a player your goal is to choose a storyline you want to play and complete the objectives that are given from that storyline. For example in the storyline "Turbo Tech Takedown" your main goal is to track down the prototype stolen and leave your vehicle unscathed.
 
 #### Game Genre and Related Games
-![car_wars](https://github.com/user-attachments/assets/638f7acf-adcb-41fe-bd36-6c814538184a)
+<img src="https://github.com/user-attachments/assets/638f7acf-adcb-41fe-bd36-6c814538184a" height="300" />  
 
 - **Inspiration from turn-based tactics** – Car Wars, Into the Breach, Advance Wars.
 
-![mad_max](https://github.com/user-attachments/assets/6c7f453c-acf2-4f7b-b1f5-3cc725e6ca46)
+<img src="https://github.com/user-attachments/assets/6c7f453c-acf2-4f7b-b1f5-3cc725e6ca46" height="300" />  
 
 - **Real-time vehicular combat** – Twisted Metal, Mad Max.
 - **Customization and RPG elements** – design your own car loadouts, balancing speed, weapons, and durability.
 
-![mariokart](https://github.com/user-attachments/assets/14960b13-3468-44c6-9864-b71068a825a0)
-![gran_turismo](https://github.com/user-attachments/assets/cdaf65c8-84d3-4ef0-8bfd-e3976961e108)
+<img src="https://github.com/user-attachments/assets/14960b13-3468-44c6-9864-b71068a825a0" height="300" />  
+<img src="https://github.com/user-attachments/assets/cdaf65c8-84d3-4ef0-8bfd-e3976961e108" height="300" /> 
 
 - **Storyline inspiration** - Mario Cart, Spy Kids, Grand Turismo
 
@@ -94,7 +94,7 @@ As a player your goal is to choose a storyline you want to play and complete the
 
 
 ## HUD Concept Art
-<img width="1024" height="1080" alt="IMG_2242" src="https://github.com/user-attachments/assets/0e641f6e-de99-440a-a8ca-6f2f8c57ab1b" />
+<img height="300" alt="IMG_2242" src="https://github.com/user-attachments/assets/0e641f6e-de99-440a-a8ca-6f2f8c57ab1b" />
 
 ---
 
