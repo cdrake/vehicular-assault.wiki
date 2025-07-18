@@ -143,6 +143,31 @@ sequenceDiagram
     Renderer->>Player: Draw frame
   end
 ```
+***AI Controller State Diagram***
+```mermaid
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> Patrol: Start routine
+  Patrol --> Pursue: Player detected
+  Pursue --> Attack: In firing range
+  Attack --> Pursue: Player out of range
+  Pursue --> Retreat: Low health
+  Attack --> Retreat: Low health
+  Retreat --> Idle: Regain health or lose player
+```
+***AI [OODA loop](https://en.wikipedia.org/wiki/OODA_loop)***
+```mermaid
+flowchart TD
+  Start --> IsPlayerVisible{Player Visible?}
+  IsPlayerVisible -- No --> Patrol
+  IsPlayerVisible -- Yes --> IsInRange{In Firing Range?}
+  IsInRange -- Yes --> Attack
+  IsInRange -- No --> Pursue
+  Attack --> IsHealthLow{Low Health?}
+  Pursue --> IsHealthLow
+  IsHealthLow -- Yes --> Retreat
+  IsHealthLow -- No --> Continue
+```
 **Game Object / Component Diagrams**  
 ```mermaid
 graph TD
