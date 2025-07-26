@@ -62,7 +62,7 @@ As a player your goal is to choose a storyline you want to play and complete the
 - For example, there is a storyline for each different character chosen. Each of the characters will have to get into a vehicular assault but for different reasons. One of them is saving their prototype from the rogue divisions and is in a high speed chase with a convoy to secure the prototype to save the city.
 
 #### Menus and Interfaces
-- Main menu: Start Game, Options, Exit
+- Main menu: Start Game, Continue, Select Mission and Options
 - In-game HUD: Vehicle health, weapon status, score
 ---
 **Controls and HUD**
